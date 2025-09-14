@@ -1,0 +1,13 @@
+/* Result component styling */
+
+.result h2 {
+  margin-bottom: 15px;
+}
+
+.result h3 {
+  margin: 10px 0;
+}
+
+.result button {
+  margin-top: 20px;
+}

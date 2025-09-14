@@ -1,0 +1,16 @@
+/* Shared Auth styling */
+
+.card form {
+  display: flex;
+  flex-direction: column;
+}
+
+.card input {
+  margin: 10px 0;
+  padding: 10px;
+  font-size: 16px;
+}
+
+.card button {
+  margin-top: 15px;
+}
